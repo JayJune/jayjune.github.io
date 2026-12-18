@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  teaching and teamwork in October and November
-picture: "/assets/images/2609SEP/ck.jpg"
+picture: "/assets/images/2610OCT/ttw.jpg"
 date:   2026-12-17 00:00:01 +1100
 categories: update
 ---
@@ -10,8 +10,8 @@ categories: update
         Merry Christmas! Sorry this comes late as I have just returned from leave over Nov-Dec, and some of this has been written while I was in Shanghai. As I take an extended break it has been a good time of reflecting on how God has been at work over the last two years. I am always thankful to God for your partnership, and I pray that as you look over the last two years you also can give thanks to God for how he has been at work, and pray for many more years of God’s fruitfulness in your life.
     </div>
     <div class="col-lg-6 my-4 d-flex flex-column align-items-center">
-        <img class="blog-inline-image" src="/assets/images/2609SEP/ck.jpg">
-        <i class="text-center">Hello from kid's church teaching from Zechariah! I made a mess of my breakfast, and in doing so sinned against God and my family. But praise be to God who makes us clean in Jesus!</i>
+        <img class="blog-inline-image" src="/assets/images/2610OCT/ttw.jpg">
+        <i class="text-center">Hello from another fruitful session in equipping our church to teach The Word!</i>
     </div>
 </div>
 
@@ -39,8 +39,8 @@ categories: update
         Over three days in October, we made the early morning 6am trek each day from Ryde to Oran Park by car as a staff team to keep thinking about how we work as a team. This was a fruitful time of being encouraged in hearing about how other staff teams work together, as well as being challenged on how we can further hone and sharpen our ministry in effectively serving lots of people. I was personally challenged in thinking about how I rest and reflect well in my ministry, and how I serve effectively in supporting and growing people as we serve alongside one another.
     </div>
     <div class="col-lg-6 my-4 d-flex flex-column align-items-center">
-        <img class="blog-inline-image" src="/assets/images/2609SEP/training-hub.jpg">
-        <i class="text-center">We hosted at Captivate Ryde, here's a look at where our usual staff and ministry meetings are held</i>
+        <img class="blog-inline-image" src="/assets/images/2610OCT/RA.png">
+        <i class="text-center">We're focusing hard thinking about how to work together better as a team.</i>
     </div>
 </div>
 <div class="row flex-lg-row-reverse align-items-center">
@@ -49,8 +49,8 @@ categories: update
         My final time preaching at Captivate as an apprentice was from Zechariah 8. Over my many sermons, I’ve felt that each time God has been teaching me about how much more I have to learn about Him and the Bible. It’s also shown me how much I have to grow in being able to discern where I can spend more time in preparation for teaching, especially in working on how to communicate effectively. My first sermon draft felt very flat and wordy, but I’ve seen how God has grown me in being able to discern that for myself, and being able to work on that meant that my final draft was good, and from start to end the sermon was completed (in what I felt like) was record time for me! The big idea for my sermon was that Hod’s return being renewal to live joyfully for him. You can listen to the sermon here!
     </div>
     <div class="col-lg-6 my-4 d-flex flex-column align-items-center">
-        <img class="blog-inline-image" src="/assets/images/2609SEP/ttw.jpg">
-        <i class="text-center">Some word analysis that was done on our passage, unfortunately I didn't get a photo of the board that had immaculate handwriting</i>
+        <img class="blog-inline-image" src="/assets/images/2610OCT/preaching.jpg">
+        <i class="text-center">Every time I preach, I've felt more comfortable up the front as I become more dependent on God to be working through His word.</i>
     </div>
 </div>
 <div class="row flex-lg-row align-items-center">
@@ -59,8 +59,8 @@ categories: update
         My final time teaching at youth was at our combined youth event for 5 Presbyterian churches in Northern Sydney. We pitched this as an evangelistic event for youth to invite their friends, and praise God for three friends of our youth who came and heard the gospel! I spoke from Luke 9:10-25, and I majored on the point of not just knowing of Jesus, but knowing him personally. The passage shows us Jesus who cares for a large crowd of people personally, beyond their expectations, yet they don’t even know who he truly is. And Peter, even being able to identify Christ, did not truly understand how Christ would serve him beyond his expectations. He would suffer, die, and be raised again, so that we could live with Him!
     </div>
     <div class="col-lg-6 my-4 d-flex flex-column align-items-center">
-        <img class="blog-inline-image" src="/assets/images/2609SEP/focus.jpg">
-        <i class="text-center">When asked to make a "sacred cow" statue of our service, every table mentioned people being late to service, each time people sculpted a later time!</i>
+        <img class="blog-inline-image" src="/assets/images/2610OCT/nsync.jpg">
+        <i class="text-center">Speaking from a familiar location as we hosted our combined event for the first time!</i>
     </div>
 </div>
 <div class="row flex-lg-row-reverse align-items-center">
@@ -69,8 +69,8 @@ categories: update
         I have handed over my usual tasks to one of the other ministers, and planned for the year ahead with multiple teams, including coming up with a 2027 plan for the ones I lead. I am also happy to say that I will be attending Christ college next year! I’ve signed up for full time study, so am keen to get a start on studying (but it’s all Greek to me anyway). It’s a bit weird to think about studying after graduating from uni 6 years ago, and weird to think about writing essays (of which I only did a total of two in my entirety of university).
     </div>
     <div class="col-lg-6 my-4 d-flex flex-column align-items-center">
-        <img class="blog-inline-image" src="/assets/images/2609SEP/kyck.jpg">
-        <i class="text-center">One of our youth reading Jonah 1 for over 1000 people!</i>
+        <img class="blog-inline-image" src="/assets/images/2610OCT/foh.jpg">
+        <i class="text-center">If welcoming does a great job in 2027... "They even remember my dog's name"</i>
     </div>
 </div>
 
@@ -115,7 +115,7 @@ categories: update
         <h3>🙏 Thank you again for your partnership in the gospel! Shoot through a message when you've prayed (even if it's just a "hey!") and let me know how I can be praying for you also!</h3>
     </div>
     <div class="col-lg-6 my-4 d-flex flex-column align-items-center">
-        <img class="blog-inline-image" src="/assets/images/2609SEP/bmt.jpg">
-        <i class="text-center">Hello from our family at echo point lookout while up in the blue mountains!</i>
+        <img class="blog-inline-image" src="/assets/images/2610OCT/hk.jpg">
+        <i class="text-center">Hello from our family at Victoria Harbour in Hong Kong!</i>
     </div>
 </div>
